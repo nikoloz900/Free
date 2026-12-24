@@ -857,3 +857,53 @@ body{font-family:var(--font-poppins);background:var(--ivory)}button,a,input,sele
 @media(max-width:1000px){.premiumHome .header:before{background-size:130% 100px!important;background-position:center top!important}.premiumHome .header .tpDesktopNav{padding:8px!important}}
 @media(max-width:800px){.premiumHome .header:before{height:80px!important;background-size:155% 80px!important;opacity:.9!important}.v7Store .tpFlagLanguage>summary{min-height:35px!important;padding:6px!important}.v7Store .tpFlagLanguage>summary img{width:27px!important;height:18px!important}.v7Store .tpFlagDropdown{width:150px!important}}
 @media(max-width:450px){.premiumHome .header:before{background-size:190% 78px!important;opacity:.75!important}.premiumHome .header .actions{gap:2px!important}.v7Store .tpFlagLanguage>summary{padding:5px!important;gap:3px!important}.v7Store .tpFlagLanguage>summary img{width:24px!important;height:17px!important}.v7Store .tpFlagLanguage>summary svg{width:11px!important}}
+
+
+/* DARK MODE RESTORATION — keep Christmas details, restore readable dark surfaces. 
+   Loaded last so seasonal !important styles do not override user selection. */
+:root[data-theme="dark"] .v7Store{--ivory:#19151a!important;--ink:#f7e9df!important;--muted:#cbb7b8!important;--line:#604951!important;--wine:#e4a3b3!important;color:#f7e9df!important;background:#19151a!important}
+:root[data-theme="dark"] .premiumHome .header{background:linear-gradient(180deg,#2b1923,#24141d)!important;border-bottom-color:#c69d61!important;color:#f8e8dd!important}
+:root[data-theme="dark"] .premiumHome .header .brand{background:#35202a!important;border-color:#d2a85f!important;color:#f2d79d!important}
+:root[data-theme="dark"] .premiumHome .header .brand b{color:#f4dbb0!important}
+:root[data-theme="dark"] .premiumHome .header .brand small{color:#d3b17b!important}
+:root[data-theme="dark"] .premiumHome .header .tpDesktopNav,:root[data-theme="dark"] .premiumHome .header .actions{background:#30202bcf!important;color:#f7e6dd!important}
+:root[data-theme="dark"] .premiumHome .header .tpDesktopNav a,:root[data-theme="dark"] .premiumHome .header .tpCategoryTrigger{color:#f8e9df!important}
+:root[data-theme="dark"] .premiumHome .header .actions>a{background:#442733!important}
+:root[data-theme="dark"] .premiumHome .header .actions svg{color:#f5d9bb!important}
+:root[data-theme="dark"] .v7Store .tpFlagLanguage>summary,:root[data-theme="dark"] .premiumHome .header .actions .tpFlagLanguage>summary{background:#3b2730!important;color:#ffeddd!important;border-color:#956a6a!important}
+:root[data-theme="dark"] .v7Store .tpFlagDropdown{background:#30212b!important;border-color:#a27675!important;color:#fff1e7!important}
+:root[data-theme="dark"] .v7Store .tpFlagDropdown button{color:#fff1e7!important}
+:root[data-theme="dark"] .v7Store .tpFlagDropdown button:hover,:root[data-theme="dark"] .v7Store .tpFlagDropdown button[aria-pressed=true]{background:#5b3546!important}
+:root[data-theme="dark"] .premiumHome .holidayHeroEditorial{background:#241820!important}
+:root[data-theme="dark"] .premiumHome .holidayHeroEditorial .premiumHeroCopy{background:radial-gradient(circle at 10% 8%,#4b2c37,transparent 53%),linear-gradient(120deg,#302027,#21171d)!important;color:#f7e4d9!important}
+:root[data-theme="dark"] .premiumHome .holidayHeroEditorial .premiumHeroCopy h1 span{color:#e8c08a!important}
+:root[data-theme="dark"] .premiumHome .holidayHeroEditorial .premiumHeroCopy h1 strong{color:#ffe5db!important}
+:root[data-theme="dark"] .premiumHome .holidayHeroEditorial .premiumHeroCopy>p{color:#e8d3cf!important}
+:root[data-theme="dark"] .premiumHome .holidayHeroEditorial .premiumHeroEyebrow{background:#4b2a37!important;border-color:#c18b78!important;color:#f2d9c6!important}
+:root[data-theme="dark"] .premiumHome .holidayHeroEditorial .premiumHeroSecondary{background:#3e2630!important;color:#fff0e5!important;border-color:#c69c70!important}
+:root[data-theme="dark"] .premiumHome .holidayHeroEditorial .premiumHeroSecondary:hover{background:#543442!important}
+:root[data-theme="dark"] .premiumHome .holidayHeroEditorial .premiumHeroPrimary{background:#9b3754!important;border-color:#c07485!important}
+:root[data-theme="dark"] .premiumHome .holidayCategorySection{background:linear-gradient(180deg,#231920,#2d1b25)!important;border-top-color:#9b704d!important}
+:root[data-theme="dark"] .premiumHome .holidaySectionTitle h2{color:#fff1e5!important}
+:root[data-theme="dark"] .premiumHome .holidaySectionTitle p,:root[data-theme="dark"] .premiumHome .holidaySectionTitle>span{color:#d8bcb2!important}
+:root[data-theme="dark"] .premiumHome .holidayCategoryCard{background:#35252c!important;border-color:#79515b!important;color:#f9e8dc!important}
+:root[data-theme="dark"] .premiumHome .holidayCategoryLabel,:root[data-theme="dark"] .premiumHome .holidayCategoryLabel strong{color:#fff0e7!important}
+:root[data-theme="dark"] .premiumHome .premiumTrust{background:#2b2027!important;border-color:#69505a!important}
+:root[data-theme="dark"] .premiumHome .premiumTrust b{color:#fff0e6!important}
+:root[data-theme="dark"] .premiumHome .premiumTrust small{color:#d2bec0!important}
+:root[data-theme="dark"] .v7Store .shopLayout{background:linear-gradient(180deg,#221921,#19151a)!important;color:#f8e9df!important}
+:root[data-theme="dark"] .v7Store .directCatalogHeading{border-bottom-color:#855b61!important}
+:root[data-theme="dark"] .v7Store .directCatalogHeading h1{color:#fff0e5!important}
+:root[data-theme="dark"] .v7Store .directCatalogHeading>div:first-child>span{color:#d6bec3!important}
+:root[data-theme="dark"] .v7Store .catalogBar button,:root[data-theme="dark"] .v7Store .catalogBar select{background:#34262e!important;color:#fff0e8!important;border-color:#76515c!important}
+:root[data-theme="dark"] .v7Store .productCard{background:#30232b!important;border-color:#684a53!important}
+:root[data-theme="dark"] .v7Store .productMeta small{color:#dac0b6!important}
+:root[data-theme="dark"] .v7Store .productMeta strong{color:#fff0e6!important}
+:root[data-theme="dark"] .v7Store .productMeta>b{color:#f5c48d!important}
+:root[data-theme="dark"] .v7Store .productCard .wish{background:#47313b!important;color:#f8e0d8!important;border-color:#86606b!important}
+:root[data-theme="dark"] .v7Store .premiumAllProducts{background:#9e3e59!important;color:#fff5ec!important;border-color:#b77689!important}
+:root[data-theme="dark"] .v7Store .boutiqueFooter{background:#231920!important;color:#f6e6de!important}
+:root[data-theme="dark"] .v7Store .boutiqueFooterTop{background:#2c2028!important;border-top-color:#b88b5e!important}
+:root[data-theme="dark"] .v7Store .boutiqueFooterIntro h2,:root[data-theme="dark"] .v7Store .boutiqueFooterIntro p{color:#f8e8df!important}
+:root[data-theme="dark"] .v7Store .boutiqueFooterLinks{background:#310d21!important;color:#fff0e8!important}
+:root[data-theme="dark"] .v7Store .footerBottom{background:#1d0b16!important;color:#e8d0c4!important}
