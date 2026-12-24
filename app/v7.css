@@ -579,3 +579,93 @@ body{font-family:var(--font-poppins);background:var(--ivory)}button,a,input,sele
 @media(max-width:900px){.premiumHome .holidayCollectionNotice{padding:23px 25px 23px 75px;margin:22px 20px 0}.premiumHome .holidayNoticeDecor{left:17px;font-size:19px}.premiumHome .holidayCollectionNotice>a{padding:12px 15px}}
 @media(max-width:620px){.premiumHome .holidayTopbar{gap:9px;padding:9px 10px;font-size:10px}.holidayTopbar>span:first-child,.holidayTopbar>span:last-child{font-size:9px;letter-spacing:0}.premiumHome .holidayHero:after{top:10%;left:10%}.premiumHome .holidayCollectionNotice{display:flex;flex-direction:column;align-items:flex-start;text-align:left;padding:22px 21px 22px 52px;margin:16px 12px 0;gap:13px;border-radius:12px}.premiumHome .holidayNoticeDecor{left:13px;top:25px;font-size:15px;writing-mode:vertical-rl}.premiumHome .holidayCollectionNotice>a{width:100%;justify-content:center}.premiumHome .holidayCollectionNotice h2{font-size:19px}.premiumHome .holidayCollectionNotice p{font-size:11px}}
 @media(prefers-reduced-motion:reduce){.premiumHome .holidayHero .premiumHeroPrimary:hover{transform:none}}
+
+
+/* FESTIVE 2026 / full public storefront visual refresh */
+.v7Store{--tp-xmas-wine:#651229;--tp-xmas-deep:#3b0719;--tp-xmas-gold:#d6ad6c;--tp-xmas-cream:#fff9ee}
+.tpHolidayAnnouncement{background:linear-gradient(95deg,#430718,#761a32,#46091b);color:#fff8e9;display:flex;align-items:center;justify-content:center;gap:25px;padding:10px 16px;font-size:12px;font-weight:600;letter-spacing:.025em;line-height:1.6;text-align:center;border-bottom:1px solid #e9c89185}
+.tpHolidayAnnouncement>span:first-child,.tpHolidayAnnouncement>span:last-child{color:#f3cf84;letter-spacing:.23em}
+.v7Store .header{background:#fffdf8;border-bottom:1px solid #d9bd95;box-shadow:0 7px 20px #450b1912;min-height:89px}
+.v7Store .header .brand{color:#651229;letter-spacing:.03em}
+.v7Store .header .brand b{font-weight:600;text-shadow:0 1px 0 #f4e3c0}
+.v7Store .header .brand small{color:#a27b40;letter-spacing:.49em;font-weight:700}
+.v7Store .header nav{font-size:13px;font-weight:600;color:#4b2029}
+.v7Store .header .actions>a{display:grid;place-items:center;border-radius:50%;width:37px;height:37px;background:#f8edf0;transition:background .2s,transform .2s}
+.v7Store .header .actions>a:hover{background:#efd4dc;transform:translateY(-2px)}
+.v7Store .header .actions svg{color:#672337}
+.v7Store .header .tpCategoryTrigger{font-size:13px;font-weight:600}
+.v7Store .header .tpCategoryPanel{box-shadow:0 18px 40px #45132024}
+.v7Store .header .tpThemeSwitch{opacity:.88}
+.premiumHome .holidayTopbar{font-size:13px;padding:14px 16px;letter-spacing:.04em;background:linear-gradient(95deg,#640f28,#8f2848 55%,#590d24);color:#fff6e8;font-weight:650}
+.premiumHome .holidayHeroV2{min-height:540px;background:linear-gradient(125deg,#fff6e9 0%,#f7e4dd 44%,#fff7e9 100%);border-bottom:4px solid #d8b77b;box-shadow:0 15px 34px #4e0b1d17}
+.premiumHome .holidayHeroV2 .premiumHeroCopy{padding-top:62px;padding-bottom:62px}
+.premiumHome .holidayHeroV2 .premiumHeroEyebrow{font-size:12px;font-weight:700;color:#85253e;letter-spacing:.1em}
+.premiumHome .holidayHeroV2 .premiumHeroCopy h1{margin-top:13px;margin-bottom:18px}
+.premiumHome .holidayHeroV2 .premiumHeroCopy h1 span{display:block;font-size:clamp(27px,2.8vw,42px);font-weight:600;color:#b88c47}
+.premiumHome .holidayHeroV2 .premiumHeroCopy h1 strong{display:block;font-size:clamp(34px,4vw,64px);font-weight:700;line-height:1.36;color:#5f122c;text-shadow:0 1px #fff}
+.premiumHome .holidayHeroV2 .premiumHeroCopy>p{font-size:clamp(13px,1.2vw,16px);line-height:1.85;color:#563c43;max-width:500px}
+.premiumHome .holidayHeroV2 .premiumHeroActions{margin-top:12px}
+.premiumHome .holidayHeroV2 .premiumHeroActions a{font-size:13px;font-weight:700;border-radius:13px;padding:15px 21px}
+.premiumHome .holidayHeroV2 .premiumHeroVisual{border-left:5px solid #f1d6b6}
+.premiumHome .holidayHeroV2 .premiumHeroVisual:before{content:"";position:absolute;inset:0;z-index:4;pointer-events:none;background:linear-gradient(90deg,#64182912,transparent 25%),radial-gradient(circle at 83% 15%,#fff9e5aa,transparent 28%)}
+.premiumHome .holidayHeroV2 .premiumHeroPhotoNote{position:absolute;bottom:24px;right:21px;z-index:7;background:#fff6eae8;color:#5a2733;border:1px solid #c89d69;padding:9px 16px;border-radius:999px;font-size:10px;font-weight:650;letter-spacing:.14em}
+.premiumHome .holidayHeroV2 .holidayVisualSparkles{font-size:27px;top:22px;right:20px;text-shadow:0 1px 7px #512026a9}
+.premiumHome .holidayCategorySection{padding:62px max(26px,5vw) 44px;background:linear-gradient(180deg,#fffdf9,#faf0e8)}
+.holidaySectionTitle{text-align:center;color:#55192c;margin-bottom:29px}
+.holidaySectionTitle>span{color:#a27742;font-size:11px;font-weight:700;letter-spacing:.2em}
+.holidaySectionTitle h2{font:700 clamp(22px,2.9vw,34px)/1.5 var(--serif);margin:10px 0 8px;color:#57152a}
+.holidaySectionTitle p{margin:0;font-size:13px;color:#735b5c;font-weight:500}
+.holidayCategoryGrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;max-width:1360px;margin:0 auto}
+.holidayCategoryCard{display:block;overflow:hidden;border:1px solid #e4cda9;border-radius:16px;background:#fff;box-shadow:0 8px 22px #55222a12;transition:transform .25s,box-shadow .25s}
+.holidayCategoryCard:hover{transform:translateY(-5px);box-shadow:0 15px 30px #55222a24}
+.holidayCategoryImage{position:relative;height:210px;overflow:hidden;background:linear-gradient(135deg,#f3e7d8,#ead3d0)}
+.holidayCategoryImage .fashion{height:100%;width:100%}
+.holidayCategoryImage .fashion img{width:100%;height:100%;object-fit:cover;transition:transform .3s}
+.holidayCategoryCard:hover img{transform:scale(1.065)}
+.holidayCategoryFallback{display:grid;place-items:center;height:100%;font-size:65px;color:#bd9a62}
+.holidayCategoryLabel{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:17px 17px 19px;color:#531e2b;font-size:14px}
+.holidayCategoryLabel strong{font-weight:700;line-height:1.5}
+.holidayCategoryLabel svg{color:#a57940}
+.premiumHome .premiumTrust{background:#fffdf9;border-top:1px solid #ead5b6;border-bottom:1px solid #ead5b6;padding-top:24px;padding-bottom:24px}
+.premiumHome .premiumTrust b{font-size:12px;font-weight:700;color:#512534}
+.premiumHome .premiumTrust small{font-size:10px;color:#705d60}
+.premiumHome .premiumTrust svg{color:#a37142}
+.premiumHome .holidayCollectionNotice{margin-top:0;margin-bottom:0;border-radius:0;border-left:0;border-right:0;box-shadow:none;padding-top:32px;padding-bottom:32px}
+.v7Store .shopLayout{background:linear-gradient(180deg,#fffaf4,#fff 180px,#fffaf6);padding-bottom:64px}
+.v7Store .directCatalogHeading{border-bottom:2px solid #e7cda7;padding-bottom:19px;margin-bottom:25px}
+.v7Store .directCatalogHeading h1{font-weight:700;color:#572033}
+.v7Store .directCatalogHeading>div:first-child>span{color:#765f62;font-size:12px;font-weight:600}
+.v7Store .catalogBar button,.v7Store .catalogBar select{border:1px solid #d8bfae;background:#fff;border-radius:10px;font-size:12px;font-weight:600;min-height:39px}
+.v7Store .productGrid{gap:24px 17px}
+.v7Store .productCard{background:#fff!important;border:1px solid #ead9d6;border-radius:16px;overflow:hidden;box-shadow:0 6px 20px #611b2910;transition:transform .25s,box-shadow .25s}
+.v7Store .productCard:hover{transform:translateY(-4px);box-shadow:0 14px 29px #611b2924}
+.v7Store .productImg{border-radius:0;overflow:hidden}
+.v7Store .productImg .fashion{background:#f8f2ee}
+.v7Store .productMeta{padding:15px 15px 18px;gap:11px}
+.v7Store .productMeta small{font-size:11px;color:#966d74;font-weight:600}
+.v7Store .productMeta strong{font-size:13px;font-weight:650;color:#38262a;line-height:1.55}
+.v7Store .productMeta>b{font-size:14px;font-weight:700;color:#661a34}
+.v7Store .productBadge{background:#7c1c38;color:#fff;border-radius:0 0 9px 0;font-size:10px;font-weight:700;padding:7px 11px}
+.v7Store .productCard .wish{background:#fffef5eb;border:1px solid #ecd2c9;border-radius:50%}
+.v7Store .premiumAllProducts{background:#68162f;color:#fff!important;border:1px solid #68162f;font-size:13px;font-weight:700;padding:15px 28px;box-shadow:0 8px 18px #59162c24}
+.v7Store .premiumAllProducts:hover{background:#8f2948;color:#fff!important}
+.v7Store .boutiqueFooter{background:#fffaf5}
+.v7Store .boutiqueFooterTop{border-top:3px solid #c7a16a}
+.v7Store .boutiqueFooterLinks{background:#5a0d26;color:#fff7e9}
+.v7Store .boutiqueFooterLinks a,.v7Store .boutiqueFooterLinks span{color:inherit}
+.v7Store .footerBottom{background:#460919;color:#ffefd6}
+:root[data-theme=dark] .v7Store .header{background:#26191e;color:#f3e6dd}
+:root[data-theme=dark] .v7Store .header nav{color:#eedcdc}
+:root[data-theme=dark] .v7Store .header .actions>a{background:#49303a}
+:root[data-theme=dark] .v7Store .header .actions svg{color:#f5d9b7}
+:root[data-theme=dark] .v7Store .productCard{background:#2a2023!important;border-color:#684953}
+:root[data-theme=dark] .v7Store .productMeta strong{color:#fff0e8}
+:root[data-theme=dark] .v7Store .shopLayout{background:#20191b}
+:root[data-theme=dark] .premiumHome .holidayCategorySection{background:#2b1b22}
+:root[data-theme=dark] .holidaySectionTitle h2{color:#f8e4da}
+:root[data-theme=dark] .holidayCategoryCard{background:#32272b;border-color:#69434d}
+:root[data-theme=dark] .holidayCategoryLabel{color:#fff0e3}
+@media(max-width:1000px){.holidayCategoryGrid{gap:12px}.holidayCategoryImage{height:170px}.premiumHome .holidayCategorySection{padding:39px 22px}}
+@media(max-width:750px){.holidayCategoryGrid{grid-template-columns:repeat(2,minmax(0,1fr))}.holidayCategoryImage{height:190px}.v7Store .header{min-height:75px}.tpHolidayAnnouncement{gap:9px;font-size:11px}.premiumHome .holidayHeroV2 .premiumHeroCopy h1 strong{font-size:clamp(28px,4vw,42px)}}
+@media(max-width:620px){.tpHolidayAnnouncement{font-size:10px;padding:9px 7px}.tpHolidayAnnouncement>span:first-child,.tpHolidayAnnouncement>span:last-child{letter-spacing:0;font-size:9px}.premiumHome .holidayHeroV2 .premiumHeroCopy{padding:29px 22px 35px}.premiumHome .holidayHeroV2 .premiumHeroEyebrow{font-size:10px}.premiumHome .holidayHeroV2 .premiumHeroCopy h1 strong{font-size:31px}.premiumHome .holidayHeroV2 .premiumHeroVisual{border-left:0;border-bottom:3px solid #d6ac78}.premiumHome .holidayCategorySection{padding:35px 13px 30px}.holidayCategoryGrid{gap:10px}.holidayCategoryImage{height:170px}.holidayCategoryLabel{padding:12px;font-size:12px}.holidaySectionTitle p{font-size:11px}.v7Store .productGrid{gap:12px}.v7Store .productMeta{padding:11px}.v7Store .productMeta strong{font-size:12px}.v7Store .productMeta>b{font-size:12px}.v7Store .directCatalogHeading h1{font-size:24px}.v7Store .productCard{border-radius:11px}}
+@media(prefers-reduced-motion:reduce){.holidayCategoryCard,.v7Store .productCard{transition:none}.holidayCategoryCard:hover,.v7Store .productCard:hover{transform:none}}
