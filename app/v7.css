@@ -546,3 +546,36 @@ body{font-family:var(--font-poppins);background:var(--ivory)}button,a,input,sele
 
 /* Clickable Messenger support tile */
 .premiumTrust .premiumTrustContact{display:flex;align-items:center;gap:15px;padding:5px 15px;text-decoration:none;color:inherit;border-radius:8px;transition:background .2s}.premiumTrustContact:hover{background:#f7e9eb}.premiumTrustContact .premiumTrustArrow{width:15px;height:15px;margin-left:auto;color:#a8344d}.premiumTrustContact:focus-visible{outline:2px solid #a8344d;outline-offset:3px}@media(max-width:620px){.premiumTrust .premiumTrustContact{padding:4px 6px;gap:8px}.premiumTrustContact .premiumTrustArrow{display:none}}
+
+
+/* Topuria Premium / holiday storefront 2026 — visual-only, existing catalog and checkout preserved */
+.premiumHome .holidayTopbar{display:flex;justify-content:center;align-items:center;gap:22px;background:linear-gradient(90deg,#49091b,#7d1836 42%,#5b0925);padding:12px 18px;color:#fff4dc;text-align:center;font:500 12px/1.5 var(--font-poppins),sans-serif;letter-spacing:.025em;box-shadow:inset 0 1px #d7b77b6b}
+.holidayTopbar>span:first-child,.holidayTopbar>span:last-child{color:#e9c98d;letter-spacing:.4em;font-size:13px}
+.premiumHome .holidayHero{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(135deg,#fdf9f5 5%,#f8eee9 50%,#f0e3dd)}
+.premiumHome .holidayHero:before{content:"";position:absolute;inset:0;pointer-events:none;z-index:3;opacity:.42;background-image:radial-gradient(circle,#e6ca99 1.3px,transparent 2px),radial-gradient(circle,#f6dfbd 1px,transparent 2px);background-size:120px 110px,176px 163px;background-position:17px 13px,70px 60px}
+.premiumHome .holidayHero:after{content:"✧";position:absolute;top:8%;left:38%;font-size:86px;font-family:Georgia,serif;color:#b6935c;opacity:.18;pointer-events:none;z-index:1}
+.premiumHome .holidayHero .premiumHeroCopy{position:relative;z-index:4}
+.premiumHome .holidayHero .premiumHeroCopy:before{content:"";position:absolute;left:-145px;bottom:-180px;width:370px;height:370px;border:1px solid #cbab7e44;border-radius:50%;pointer-events:none}
+.premiumHome .holidayHero .premiumHeroCopy h1 span{color:#9b7453}
+.premiumHome .holidayHero .premiumHeroCopy h1 strong{color:#64142c}
+.premiumHome .holidayMiniNote{display:block;color:#b48b52;letter-spacing:.4em;font:20px Georgia,serif;margin:12px 0 0}
+.premiumHome .holidayHero .premiumHeroPrimary{background:linear-gradient(110deg,#6d1734,#8d2f47);border-color:#6d1734;color:white;box-shadow:0 9px 28px #65173030;border-radius:8px}
+.premiumHome .holidayHero .premiumHeroPrimary:hover{background:#541329;transform:translateY(-2px)}
+.premiumHome .holidayHero .premiumHeroSecondary{border-color:#b99d7a;color:#713b42;border-radius:8px}
+.premiumHome .holidayHero .premiumHeroVisual{position:relative;overflow:hidden;background:linear-gradient(145deg,#f2e3d4,#e5cebf)}
+.premiumHome .holidayHero .premiumHeroVisual:after{content:"";position:absolute;pointer-events:none;inset:0;box-shadow:inset 0 0 70px #45152624}
+.premiumHome .holidayHero .premiumHeroVisual .fashion img{object-fit:cover}
+.premiumHome .holidayVisualSparkles{position:absolute;top:17px;right:16px;z-index:6;font-size:22px;letter-spacing:.45em;color:#e8c88f;text-shadow:0 2px 12px #541a32}
+.premiumHome .holidayCollectionNotice{position:relative;overflow:hidden;margin:36px max(20px,4vw) 4px;display:flex;align-items:center;justify-content:space-between;gap:28px;padding:25px 38px 25px 125px;border-radius:16px;background:linear-gradient(115deg,#500c23 0%,#7c1a39 55%,#621228 100%);color:#fff9ef;border:1px solid #c39467;box-shadow:0 13px 32px #4f13231a}
+.premiumHome .holidayCollectionNotice:before,.premiumHome .holidayCollectionNotice:after{content:"✧";position:absolute;color:#f3c98159;font:96px Georgia,serif;right:20%;top:-40px;pointer-events:none}
+.premiumHome .holidayCollectionNotice:after{top:auto;bottom:-65px;left:28%;right:auto}
+.premiumHome .holidayNoticeDecor{position:absolute;left:30px;color:#f2d59b;font:29px Georgia,serif;letter-spacing:.14em}
+.premiumHome .holidayNoticeEyebrow{font-size:10px;letter-spacing:.18em;color:#f0cf9c}
+.premiumHome .holidayCollectionNotice h2{font:500 clamp(17px,2.1vw,27px)/1.5 var(--serif);margin:7px 0 6px}
+.premiumHome .holidayCollectionNotice p{font:400 12px/1.7 var(--font-poppins);margin:0;color:#f5dede}
+.premiumHome .holidayCollectionNotice>a{flex-shrink:0;display:flex;align-items:center;justify-content:center;gap:10px;background:#f9e6bd;color:#59162d;border-radius:999px;padding:13px 21px;font-size:12px;font-weight:600;box-shadow:0 5px 15px #0002}
+.premiumHome .holidayCollectionNotice>a:hover{background:#fff1d3;color:#59162d}
+.premiumHome .shopLayout{scroll-margin-top:110px}
+@media(max-width:900px){.premiumHome .holidayCollectionNotice{padding:23px 25px 23px 75px;margin:22px 20px 0}.premiumHome .holidayNoticeDecor{left:17px;font-size:19px}.premiumHome .holidayCollectionNotice>a{padding:12px 15px}}
+@media(max-width:620px){.premiumHome .holidayTopbar{gap:9px;padding:9px 10px;font-size:10px}.holidayTopbar>span:first-child,.holidayTopbar>span:last-child{font-size:9px;letter-spacing:0}.premiumHome .holidayHero:after{top:10%;left:10%}.premiumHome .holidayCollectionNotice{display:flex;flex-direction:column;align-items:flex-start;text-align:left;padding:22px 21px 22px 52px;margin:16px 12px 0;gap:13px;border-radius:12px}.premiumHome .holidayNoticeDecor{left:13px;top:25px;font-size:15px;writing-mode:vertical-rl}.premiumHome .holidayCollectionNotice>a{width:100%;justify-content:center}.premiumHome .holidayCollectionNotice h2{font-size:19px}.premiumHome .holidayCollectionNotice p{font-size:11px}}
+@media(prefers-reduced-motion:reduce){.premiumHome .holidayHero .premiumHeroPrimary:hover{transform:none}}
