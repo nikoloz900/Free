@@ -818,3 +818,42 @@ body{font-family:var(--font-poppins);background:var(--ivory)}button,a,input,sele
 @media(max-width:800px){.premiumHome .header{height:82px!important;min-height:82px!important;grid-template-columns:48px 1fr minmax(165px,auto)!important;padding:0 12px!important}.premiumHome .header .tpDesktopNav{display:none!important}.premiumHome .header>button.mobile{grid-column:1;grid-row:1;z-index:6}.premiumHome .header .brand{grid-column:2!important;justify-self:center!important;width:100px!important;height:75px!important;padding:21px 5px 5px!important}.premiumHome .header .brand b{font-size:15px!important}.premiumHome .header .brand small{font-size:6px!important}.premiumHome .header .brand:before{font-size:15px!important}.premiumHome .header:before,.premiumHome .header:after{display:none!important}.premiumHome .header .actions{grid-column:3!important;background:transparent!important}.premiumHome .header .actions>a{width:29px!important;height:29px!important}.premiumHome .holidayHeroEditorial .premiumHeroCopy h1 span{font-size:36px!important}.premiumHome .holidayHeroEditorial .premiumHeroCopy h1 strong{font-size:31px!important}}
 @media(max-width:700px){.premiumHome .holidayHeroEditorial{display:flex!important;flex-direction:column-reverse!important}.premiumHome .holidayHeroEditorial .premiumHeroVisual{height:350px!important;min-height:350px!important}.premiumHome .tpStageArch{top:24px;bottom:62px}.premiumHome .tpStageImage{top:40px;bottom:59px;left:23%;right:23%}.premiumHome .tpStageFloor{height:52px;bottom:18px}.premiumHome .tpStageFloor span{font-size:8px;padding:3px 7px}.premiumHome .holidayHeroEditorial .premiumHeroCopy{padding:33px 23px 38px!important}.premiumHome .holidayHeroEditorial .premiumHeroCopy h1 span{font-size:38px!important}.premiumHome .holidayHeroEditorial .premiumHeroCopy h1 strong{font-size:34px!important}.premiumHome .tpHolidayAnnouncement{font-size:10px!important}}
 @media(max-width:450px){.premiumHome .header{grid-template-columns:35px 1fr minmax(145px,auto)!important;gap:2px!important}.premiumHome .header .actions{gap:1px!important}.premiumHome .header .actions>a{width:26px!important;height:26px!important}.premiumHome .holidayHeroEditorial .premiumHeroActions{flex-direction:column!important;align-items:stretch!important}.premiumHome .holidayHeroEditorial .premiumHeroActions a{width:100%!important}}
+
+
+/* Final Christmas polish: high visibility pinecones + image flags (do not affect checkout). */
+.v7Store .tpFlagLanguage{position:relative!important;display:block!important;z-index:80!important;flex-shrink:0!important}
+.v7Store .tpFlagLanguage>summary{list-style:none!important;display:flex!important;align-items:center!important;justify-content:center!important;gap:6px!important;padding:8px 10px!important;cursor:pointer!important;border:1px solid #d4b38b!important;border-radius:999px!important;background:#fff9f3!important;min-height:41px!important;color:#62213a!important;box-shadow:0 2px 9px #571a2810}
+.v7Store .tpFlagLanguage>summary::-webkit-details-marker{display:none}
+.v7Store .tpFlagLanguage>summary img,.v7Store .tpFlagDropdown img{width:31px!important;height:21px!important;object-fit:cover!important;border-radius:3px!important;box-shadow:0 0 0 1px #0002!important;display:block!important;flex-shrink:0!important}
+.v7Store .tpFlagDropdown{position:absolute!important;z-index:100!important;right:0!important;top:calc(100% + 8px)!important;width:170px!important;padding:8px!important;background:#fffdf8!important;border:1px solid #d4b38b!important;border-radius:14px!important;box-shadow:0 12px 33px #41102130!important;display:flex!important;flex-direction:column!important;gap:5px!important;color:#4c1d2f!important}
+.v7Store .tpFlagDropdown button{display:flex!important;align-items:center!important;gap:10px!important;text-align:left!important;background:transparent!important;color:#4c1d2f!important;border:0!important;border-radius:9px!important;padding:8px!important;font-size:13px!important;line-height:1.4!important}
+.v7Store .tpFlagDropdown button:hover,.v7Store .tpFlagDropdown button[aria-pressed=true]{background:#f5e3e2!important}
+.premiumHome .header{background:linear-gradient(180deg,#fff6ee,#fffaf4)!important}
+.premiumHome .header:before{content:""!important;display:block!important;position:absolute!important;left:0!important;top:0!important;width:100%!important;height:104px!important;background-image:url('/holiday-garland-2026.svg')!important;background-position:center top!important;background-size:100% 104px!important;background-repeat:no-repeat!important;opacity:1!important;transform:none!important;pointer-events:none!important;z-index:1!important}
+.premiumHome .header:after{display:none!important}
+.premiumHome .header .tpDesktopNav{z-index:8!important}
+.premiumHome .header .actions{z-index:9!important}
+.premiumHome .header .brand{z-index:8!important;background:#fff9f1f2!important;box-shadow:0 4px 17px #4a12242b!important}
+.premiumHome .header .tpFlagLanguage{z-index:90!important}
+.premiumHome .header .actions .tpFlagLanguage>summary{background:#fff9f4!important}
+.premiumHome .tpHolidayAnnouncement{background:linear-gradient(90deg,#420718,#861433 50%,#420718)!important;box-shadow:inset 0 1px #e0b66b!important;font-weight:700!important;letter-spacing:.025em!important}
+.premiumHome .holidayHeroEditorial .premiumHeroCopy:before{content:"";position:absolute;left:-55px;bottom:-100px;width:230px;height:230px;border-radius:50%;background:radial-gradient(circle,#f6d6a366,transparent 65%);border:0;pointer-events:none}
+.premiumHome .holidayHeroEditorial .premiumHeroCopy{isolation:isolate}
+.premiumHome .holidayHeroEditorial .premiumHeroCopy h1 strong{font-weight:750!important}
+.premiumHome .holidayHeroEditorial .premiumHeroCopy h1 span{font-weight:700!important}
+.premiumHome .holidayHeroSnowflakes{font-size:23px!important;color:#c08b44!important;letter-spacing:.36em!important}
+.premiumHome .holidayHeroEditorial .premiumHeroVisual{isolation:isolate}
+.premiumHome .tpStageDecorationLeft,.premiumHome .tpStageDecorationRight{display:none!important}
+.premiumHome .tpStageArch{box-shadow:0 0 16px #ffe1a0,0 0 38px #f6c47c88,inset 0 0 25px #fce3b455!important}
+.premiumHome .tpStageFloor{box-shadow:0 12px 30px #29081a77,0 5px 0 #bf8c54!important}
+.premiumHome .tpStageImage{background:linear-gradient(180deg,#f3ddc8,#ead0b8)!important}
+.premiumHome .tpStageImage .fashion{background:transparent!important}
+.premiumHome .tpStageImage .fashion img{background:transparent!important}
+.premiumHome .holidayHeroEditorial .premiumHeroVisual .tpStageLights:after{content:"";position:absolute;z-index:8;left:0;right:0;top:0;height:105px;background:url('/holiday-garland-2026.svg') center top/170% 150px no-repeat;opacity:.9;pointer-events:none}
+.premiumHome .holidayHeroEditorial .premiumHeroVisual .tpStageLights{z-index:8!important}
+.premiumHome .holidayCategorySection{border-top:2px solid #d4b581!important}
+:root[data-theme=dark] .v7Store .tpFlagDropdown{background:#34252b!important;color:#fff3e5!important}
+:root[data-theme=dark] .v7Store .tpFlagDropdown button{color:#fff3e5!important}
+@media(max-width:1000px){.premiumHome .header:before{background-size:130% 100px!important;background-position:center top!important}.premiumHome .header .tpDesktopNav{padding:8px!important}}
+@media(max-width:800px){.premiumHome .header:before{height:80px!important;background-size:155% 80px!important;opacity:.9!important}.v7Store .tpFlagLanguage>summary{min-height:35px!important;padding:6px!important}.v7Store .tpFlagLanguage>summary img{width:27px!important;height:18px!important}.v7Store .tpFlagDropdown{width:150px!important}}
+@media(max-width:450px){.premiumHome .header:before{background-size:190% 78px!important;opacity:.75!important}.premiumHome .header .actions{gap:2px!important}.v7Store .tpFlagLanguage>summary{padding:5px!important;gap:3px!important}.v7Store .tpFlagLanguage>summary img{width:24px!important;height:17px!important}.v7Store .tpFlagLanguage>summary svg{width:11px!important}}
